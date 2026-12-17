@@ -1,0 +1,25 @@
+# Exclude dependencies, build artifacts, secrets, and unused local assets from EAS archives
+node_modules/
+.expo/
+.expo-verify-dist/
+dist/
+web-build/
+.git/
+.idea/
+.vscode/
+.env
+.env*.local
+*.log
+*.tsbuildinfo
+
+# Unused tutorial / design / planning / agent folders
+assets/thumbnails/
+assets/readme/
+build/
+screenshots/
+design/
+.planning/
+.agents/
+.claude/
+supabase/
+GEMINI.md

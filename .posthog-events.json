@@ -1,0 +1,92 @@
+[
+  {
+    "event": "user_signed_in",
+    "description": "User successfully signs in with email and password via Clerk",
+    "file": "app/(auth)/sign-in.tsx"
+  },
+  {
+    "event": "user_sign_in_failed",
+    "description": "User sign-in attempt failed with an error",
+    "file": "app/(auth)/sign-in.tsx"
+  },
+  {
+    "event": "user_signed_up",
+    "description": "User completes email verification and account creation via Clerk",
+    "file": "app/(auth)/sign-up.tsx"
+  },
+  {
+    "event": "user_sign_up_failed",
+    "description": "User sign-up attempt failed with an error",
+    "file": "app/(auth)/sign-up.tsx"
+  },
+  {
+    "event": "user_signed_out",
+    "description": "User signs out from the Settings screen",
+    "file": "app/(tabs)/settings.tsx"
+  },
+  {
+    "event": "subscription_expanded",
+    "description": "User expands a subscription card on the home screen to view details",
+    "file": "app/(tabs)/index.tsx"
+  },
+  {
+    "event": "subscription_collapsed",
+    "description": "User collapses an expanded subscription card on the home screen",
+    "file": "app/(tabs)/index.tsx"
+  },
+  {
+    "event": "subscription_details_viewed",
+    "description": "User opens the subscription detail screen",
+    "file": "app/subscriptions/[id].tsx"
+  },
+  {
+    "event": "subscription_created",
+    "description": "User creates a new subscription",
+    "file": "app/(tabs)/index.tsx"
+  },
+  {
+    "event": "onboarding_get_started_tapped",
+    "description": "User taps Get Started on the Welcome screen to enter authentication",
+    "file": "app/onboarding.tsx"
+  },
+  {
+    "event": "insights_day_selected",
+    "description": "User taps a weekday bar on the Monthly Insights chart to inspect daily upcoming spend",
+    "file": "app/(tabs)/insights.tsx"
+  },
+  {
+    "event": "settings_preference_updated",
+    "description": "User toggles a preference on the Settings screen",
+    "file": "app/(tabs)/settings.tsx"
+  },
+  {
+    "event": "subscription_updated",
+    "description": "User updates an existing subscription via the edit modal",
+    "file": "app/(tabs)/subscriptions.tsx"
+  },
+  {
+    "event": "subscription_cancelled",
+    "description": "User cancels/pauses a subscription and freezes its renewal date",
+    "file": "app/(tabs)/subscriptions.tsx"
+  },
+  {
+    "event": "subscription_resumed",
+    "description": "User resumes a previously paused/cancelled subscription",
+    "file": "app/(tabs)/subscriptions.tsx"
+  },
+  {
+    "event": "subscription_deleted",
+    "description": "User permanently deletes a subscription",
+    "file": "app/(tabs)/subscriptions.tsx"
+  },
+  {
+    "event": "password_reset_requested",
+    "description": "User requests a 6-digit password reset code from the Sign-In screen",
+    "file": "app/(auth)/sign-in.tsx"
+  },
+  {
+    "event": "password_reset_completed",
+    "description": "User completes password reset and signs in via Clerk",
+    "file": "app/(auth)/sign-in.tsx"
+  }
+]
